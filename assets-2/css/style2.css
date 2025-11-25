@@ -1,0 +1,360 @@
+@font-face {
+    font-family: 'nabi-mordern';
+    src: url(../fonts/nabi-modern-font.ttf);
+    font-weight: 100;
+    font-style: normal;
+  }
+
+  @font-face {
+	  font-family: 'Averta';
+	  font-style: normal;
+	  font-weight: 400;
+	  src: url(../fonts/averta-regular.woff) format('woff');
+	}
+
+  body{
+	  font-family: 'Averta';
+    font-weight: 500;
+  }
+
+  .big-text {
+    font-family: 'nabi-mordern';
+    color: #c6171f;
+    font-size: 45px;
+    margin-bottom: 0px;
+  }
+  .gallery-tit{
+    margin-bottom: 50px;
+  }
+  .project-gallery{
+    padding-block: 60px;
+    background: #ffe5e6;
+  }
+  .gallery-tit p{
+    font-family: 'Averta';
+    font-weight: 600;
+    font-size: 22px;
+  }
+  #gallery-carousel .owl-item:nth-child(even) {
+    margin-top: 30px;
+}
+#gallery-carousel .owl-nav button{
+  border: none;
+  outline: none;
+  background: none;
+}
+#gallery-carousel .owl-nav .owl-prev{
+  position: absolute;
+  top: 45%;
+  left: 10px;
+}
+#gallery-carousel .owl-nav .owl-next{
+  position: absolute;
+  top: 45%;
+  right: 10px;
+}
+
+.bigline-animate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.pr-overline .bigline-animate .topline {
+  width: calc(35% - 50px);
+  height: 20px;
+  background: #c61a21;
+  position: absolute;
+  top: 50px;
+  right: 150px;
+  z-index: 1;
+  opacity: 0.9;
+  transform-origin: left;
+}
+.pr-overline .bigline-animate .bottomline {
+  width: calc(30% - 90px);
+  height: 20px;
+  background: #c72026;
+  position: absolute;
+  bottom: 50px;
+  left: 70px;
+  z-index: 1;
+  opacity: 0.9;
+  transform-origin: right;
+}
+.pr-overline .bigline-animate .leftline {
+  width: 20px;
+  height: 65%;
+  background: #c6171f;
+  position: absolute;
+  left: 50px;
+  bottom: 50px;
+  z-index: 1;
+  opacity: 0.9;
+  transform-origin: top;
+}
+.pr-overline .bigline-animate .rightline {
+  width: 20px;
+  height: calc(60% - 100px);
+  background: #c72026;
+  position: absolute;
+  top: 70px;
+  right: 150px;
+  z-index: 1;
+  opacity: 0.9;
+  transform-origin: bottom;
+}
+/* .bigline-animate .topline,
+.bigline-animate .bottomline {
+  transform: scaleX(0);
+  transition: transform 0.9s ease-out;
+} */
+
+/* .bigline-animate .leftline,
+.bigline-animate .rightline {
+  transform: scaleY(0);
+  transition: transform 0.9s ease-out;
+
+} */
+ .project-about{
+  position: relative;
+ }
+.pr-logo {
+  margin-bottom: 20px;
+  margin-right: 115px;
+}
+.pr-logo p{
+  font-size: 20px;
+  line-height: 31px;
+}
+.project-over{
+  background: url(../images/pro-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.pr-overview{
+  padding-block: 100px;
+}
+.pr-overview h2{
+  font-family: 'nabi-mordern';
+  color: #ffff;
+  font-size: 45px;
+  margin-bottom: 30px;
+}
+.pr-points img{
+  padding: 15px 30px;
+  background: #00000087;
+  border: 2px solid rgb(189 188 188 / 75%);
+}
+.pr-points{
+  max-width: 130px;
+}
+.pr-points h6{
+  font-size: 20px;
+  color: #fff;
+  font-weight: 600;
+  margin-top: 5px;
+  line-height: 24px;
+}
+.pr-points h6 span{
+  font-size: 20px;
+  font-weight: 500;
+}
+.about-right {
+  position: absolute;
+  bottom: 20%;
+  right: 80px;
+  width: 330px ;
+}
+.project-walk {
+  height: 100dvh;
+  background: url(../images/walk-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.black-overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgb(0 0 0 / 55%);
+  opacity: 1;
+}
+.video-border h2{
+  font-family: 'nabi-mordern';
+  color: #ffff;
+  font-size: 45px;
+  margin-bottom: 30px;
+}
+.walk-video{
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.owl-nav button{
+  cursor: pointer;
+}
+.floorplan-section{
+  padding-block: 60px;
+  background: #ededed;
+  position: relative;
+}
+.floorplan-tit h2{
+  font-family: 'nabi-mordern';
+  color: #c6171f;
+  font-size: 45px;
+  margin-bottom: 0px;
+  letter-spacing: 0.1px;
+}
+.floorplan-tit p{
+  font-family: 'Averta';
+  font-weight: 600;
+  font-size: 22px;
+}
+.walk-overline .bigline-animate .topline {
+  width: calc(50% - 50px);
+  height: 20px;
+  background: #ffff;
+  position: absolute;
+  top: 50px;
+  left: 220px;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: left;
+}
+.walk-overline .bigline-animate .bottomline {
+  width: calc(50% - 90px);
+  height: 20px;
+  background: #ffff;
+  position: absolute;
+  bottom: 50px;
+  right: 220px;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: right;
+}
+.video-border{
+  position: relative;
+  z-index: 100;
+}
+.video-border img{
+  margin-bottom: 20px;
+}
+.walk-overline .bigline-animate .leftline {
+  width: 20px;
+  height: 45%;
+  background: #ffff;
+  position: absolute;
+  left: 200px;
+  top: 50px;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: top;
+}
+.walk-overline .bigline-animate .rightline {
+  width: 20px;
+  height: calc(60% - 100px);
+  background: #ffff;
+  position: absolute;
+  bottom: 50px;
+  right: 200px;
+  z-index: 1;
+  opacity: 0.7;
+  transform-origin: bottom;
+}
+#floor-slider .owl-nav button{
+  border: none;
+  background: #c6171f;
+  padding: 10px 11px;
+  border-radius: 50px;
+  outline: none;
+}
+#floor-slider .owl-nav button img{
+  width: 25px;
+}
+#floor-slider .owl-prev{
+  position: absolute;
+  left: -70px;
+  top: 50%;
+  rotate: 180deg;
+}
+#floor-slider .owl-next{
+  position: absolute;
+  right: -70px;
+  top: 50%;
+}
+.floorplan-tit{
+  margin-bottom: 30px;
+}
+
+.location{
+  background-image:url('/assets-2/images/location-bg.jpg');
+ 
+}
+.location h2{
+  font-family: 'nabi-mordern';
+  color: #c6171f;
+  font-size: 45px;
+  margin-bottom: 0px;
+  letter-spacing: 0.1px;
+}
+.location p{
+font-family: 'Averta';
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.location-img{
+  max-width: 100%;
+
+}
+
+.map2{
+  height: 422px;
+  object-fit: cover;
+  padding: 10px;
+  margin-top: -10px;
+}
+
+.location-btn{
+  display: flex;
+  margin-top: 0;
+  color: #c6171f;
+  background-color: transparent;
+  font-weight: 600;
+  border: 2px solid;
+  border-color: #c6171f;
+  border-radius: 10px;
+  padding: 5px 10px;
+  margin-right: 8px;
+}
+
+.loc-map{
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.location-heading{
+  margin-top: 70px;
+}
+.location{
+  position: relative;
+  padding-bottom: 190px;
+}
+.pink-overlay{
+  position: absolute;
+  background-color: #fb040f;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity:0.1;
+}
+
